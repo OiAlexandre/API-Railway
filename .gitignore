@@ -1,0 +1,20 @@
+# Arquivos de bytecode do Python
+__pycache__/
+*.py[cod]
+
+# Arquivos gerados pelo sistema
+*.log
+*.sqlite3
+.DS_Store # Arquivos do macOS
+Thumbs.db # Arquivos do Windows
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+
+# Dados de ambiente e configurações sensíveis
+.env
+*.json # ou o nome do seu arquivo de configuração, como 'config.json' se tiver dados sensíveis
+.vscode/ # Arquivos de configuração do VS Code
+.idea/ # Arquivos do PyCharm
